@@ -68,5 +68,4 @@ I build and ship production systems end to end: Java/Spring Boot and Python back
 
 ---
 
-<!-- Optional: keep or drop the stats cards -->
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sam2900&show_icons=true&theme=radical)
+![GitHub stats](https://github-stats-extended.vercel.app/api?username=sam2900&show_icons=true&theme=radical)
