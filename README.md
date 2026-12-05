@@ -1,116 +1,72 @@
-# 👋 Hi, I'm Saksham Mathur  
+# 👋 Hi, I'm Saksham Mathur
 
-💻 Software Engineer | 🚀 Full-Stack Developer | ☁️ Cloud Enthusiast  
+**Software Development Engineer @ AB InBev GCC** · Bengaluru, India
 
-I enjoy building scalable applications, solving complex problems, and contributing to open source. Currently exploring advanced backend systems and cloud-native architectures.  
-
----
-
-## 🔧 Tech Stack  
-- **Languages:** Java, Python, JavaScript, TypeScript  
-- **Frameworks:** Spring Boot, React Native, Node.js, Express  
-- **Databases:** PostgreSQL, MongoDB, MySQL  
-- **Cloud & DevOps:** AWS, Docker, Kubernetes, GitHub Actions, Bash Scripting, VM Provisioning, Jenkins, Ansible  
-- **Other Tools:** Git, Postman
+I build and ship production systems end to end: Java/Spring Boot and Python backends, React and React Native clients, and the Kubernetes and CI/CD plumbing that gets them to users reliably. I like work where performance, reliability and developer experience all matter.
 
 ---
 
-## 📌 Featured Projects  
+## 🔧 Tech Stack
 
-# 📊 Exploratory Data Analysis (EDA) App  
-
-An interactive **Exploratory Data Analysis (EDA) web app** built with **Python & Streamlit**.  
-This tool helps users upload datasets, visualize insights, and perform quick analysis — all from the browser.  
-
-🔗 **Live Demo**: [Try it here on Streamlit Cloud](https://eda.streamlit.app/)  
-
----
-
-## 🚀 Features  
-- 📂 Upload CSV files for instant analysis  
-- 📊 Generate descriptive statistics (mean, median, mode, etc.)  
-- 📈 Interactive visualizations (histograms, bar charts, scatter plots, heatmaps)  
-- 🔎 Correlation matrix and pair plots  
-- 🧹 Handles missing values & datatype detection  
-- ⚡ Runs entirely in the browser, no setup needed  
-- Can also do model training.
----
-
-## 🛠️ Tech Stack  
-- **Frontend & Hosting**: [Streamlit](https://semiml.streamlit.app)  
-- **Data Handling**: Pandas, NumPy  
-- **Visualization**: Matplotlib, Seaborn, Plotly  
+| Area | Tools |
+|---|---|
+| **Languages** | Java, Python, JavaScript, TypeScript, Bash |
+| **Backend** | Spring Boot, FastAPI, Node.js, Express |
+| **Frontend / Mobile** | React, React Native (offline-first) |
+| **Data** | PostgreSQL, MongoDB, MySQL |
+| **Cloud & DevOps** | Azure (AKS, Blob Storage), Docker, Kubernetes, GitHub Actions, Azure DevOps, Jenkins, Ansible |
+| **Security in CI/CD** | SonarQube, Snyk, GitGuardian, Orca, Apiiro |
+| **Observability** | Datadog, Firebase Analytics |
+| **Currently refreshing** | Terraform, AWS |
 
 ---
 
+## 🚀 What I've Built
 
-## 📦 Installation (Local Setup)  
-Clone the repository and install dependencies:  
+### 🎓 Enterprise Learning & Assessment Platform
+*React · FastAPI · Spring Boot · Azure*
 
-```bash
-git clone https://github.com/sam2900/EDA.git
-cd EDA
-pip install -r requirements.txt
-```
+- **Problem:** Video playback required downloading the whole file to the browser first, which took about a minute and generated roughly 10 support tickets a day. Uploads routed through the backend kept timing out.
+- **Solution:** First tried chunked streaming through the backend, but it bottlenecked the server. I switched to direct Blob Storage streaming and uploads using short-lived SAS URLs, so the backend only issues access and never touches the bytes.
+- **Impact:** Playback tickets dropped to zero, large (1 GB) videos start quickly, upload timeouts disappeared, and the platform handles hundreds of concurrent users.
+- **Learned:** Keep heavy data off your application servers. Measure the bottleneck before adding complexity, because my first fix moved the problem instead of removing it.
+
+### 💼 Sales Promotions & Payments Platform
+*Node.js · ERP integration*
+
+- **Problem:** Promo deals were raised in Excel, and payments were processed through thousands of manual journal entries. It was slow, error-prone and hard to audit.
+- **Solution:** Built a web app for raising SKU-level promotions, tracking actual sales volume against targets, and automatically triggering payments in the ERP through an integration.
+- **Impact:** Eliminated thousands of manual entries and rolled out nationwide.
+- **Learned:** Integrating with systems owned by other teams means designing around contracts, failure handling and reconciliation, not just the happy path.
+
+### 📱 Offline-First Field & Event Management Apps
+*React Native · Spring Boot*
+
+- **Problem:** Field teams in low-connectivity areas couldn't reliably plan events, assign tasks or track productivity.
+- **Solution:** Built offline-first mobile apps that work without a connection and sync when it returns, backed by a Spring Boot service.
+- **Impact:** Reliable use in the field and visibility into roughly $500K of event budgets.
+- **Learned:** Offline-first changes the whole design: local state, sync and conflict handling come first, and the UI follows.
+
+### ⚙️ Platform, DevSecOps & Internal Tooling
+*AKS · GitHub Actions · Azure DevOps · Datadog*
+
+- **Problem:** Manual deployments, scattered security checks and fragile script chains slowed teams down.
+- **Solution:** Designed microservice architecture and infra diagrams for AKS, added automated scanning (SAST, dependency, secrets and container checks) to CI/CD, and built CLI tools and a heartbeat and log-shipping agent.
+- **Impact:** A recurring manual workflow dropped from about a week to about a day, security checks now run on every pipeline, and services have observability from day one.
+- **Learned:** Good tooling removes steps people have to remember. Automate the boring parts and make the secure path the easy one.
+---
+
+## 📂 Open Source & Side Projects
+
+*(Add your new public repos here. Ideas below.)*
 
 ---
 
-
-
-
-
-# 🌌 UniVerse – Visual Problem-Solving Platform  
-
-**UniVerse** is an interactive platform where users can **visualize problem statements** as **nodes and graphs**, connect related ideas, and collaboratively build a structured knowledge base.  
-Think of it as **StackOverflow meets a graph network** – a new way to map, explore, and manage knowledge.  
-
-🔗 **Live Demo**: [Try UniVerse](https://uni-new-latest-1xlegbhxx-saksham-mathurs-projects.vercel.app)  
-🔗 **Repo**: [GitHub](https://github.com/sam2900/uniNew-latest)  
+## 📫 Let's Connect
+- 💼 [LinkedIn](https://www.linkedin.com/in/saksham-mathur-91b832251/)
+- 📧 sakshammathur0829@gmail.com
 
 ---
 
-## 🚀 Features  
-- 🧩 **Graph-Based Knowledge Mapping** – Visualize problem statements as nodes  
-- 🔗 **Connect Nodes** – Link related ideas, solutions, or sub-problems  
-- ➕ **CRUD Operations** – Add, edit, and delete nodes dynamically  
-- 📑 **Attach Docs** – Add supporting documents/resources to nodes  
-- 👥 **Collaboration-Ready** – Built to evolve into a shared knowledge ecosystem  
-- 🌐 **Deployed on Vercel** – Accessible instantly from anywhere  
-
----
-
-## 🛠️ Tech Stack  
-- **Frontend:** React, TailwindCSS, D3.js / React Flow (for graph visualization)  
-- **Backend :** Node.js
-- **Database:** MongoDB (for graph persistence)  
-- **Deployment:** Vercel  
-
----
-
-## 📦 Local Setup  
-
-Clone the repository:  
-
-```bash
-git clone https://github.com/sam2900/uniNew-latest.git
-cd uniNew-latest
-
-```
-
----
-
-
-
-
-## 📊 GitHub Stats  
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sam2900&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sam2900&layout=compact&theme=radical)  
-
----
-
-## 📫 Let's Connect  
-- 💼 [LinkedIn]([https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/saksham-mathur-91b832251/))  
-- 📧 Email: sakshammathur0829@gmail.com  
-
----
-⭐️ *Check out my repositories and feel free to contribute or connect with me!*  
+<!-- Optional: keep or drop the stats cards -->
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=sam2900&show_icons=true&theme=radical)
